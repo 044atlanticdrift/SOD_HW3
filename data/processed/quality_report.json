@@ -1,0 +1,36 @@
+{
+  "input_rows": 2500,
+  "output_rows": 2500,
+  "exact_duplicates_removed": 0,
+  "input_rows_with_repeated_trip_id": 0,
+  "input_missing_by_field": {
+    "trip_id": 0,
+    "started_at": 0,
+    "station": 0,
+    "duration_min": 0,
+    "price": 0,
+    "distance_km": 0,
+    "tariff": 0,
+    "payment_method": 0,
+    "status": 0
+  },
+  "trip_id_unique": true,
+  "critical_fields_complete": true,
+  "first_started_at": "2026-06-01T07:02:00",
+  "last_started_at": "2026-08-31T21:29:00",
+  "completed_rows": 2355,
+  "cancelled_rows": 145,
+  "cancelled_with_zero_duration": 41,
+  "cancelled_with_zero_price": 145,
+  "cancelled_with_zero_distance": 59,
+  "long_ride_threshold_minutes": 90,
+  "long_completed_rides": 31,
+  "maximum_duration_minutes": 125,
+  "checks": [
+    "nonempty",
+    "critical_fields",
+    "trip_id",
+    "categories",
+    "measurements"
+  ]
+}
